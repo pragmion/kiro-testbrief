@@ -1,0 +1,14 @@
+node_modules/
+coverage/
+*.tsbuildinfo
+.DS_Store
+
+# Internal working files (specs, hooks, settings) — not part of the power
+.kiro/
+
+# Per-project state (not source code)
+.test-documentation/
+
+# Build output: ignore everything in dist/ except the bundled server
+dist/*
+!dist/server.cjs

@@ -1,0 +1,57 @@
+{
+  "name": "kiro-testbrief",
+  "version": "1.0.0",
+  "description": "Kiro Power that auto-generates structured manual test instructions from Kiro specs",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "kiro-testbrief": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "bundle": "node scripts/bundle.mjs",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:property": "vitest run test/property",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "kiro",
+    "kiro-power",
+    "mcp",
+    "test-documentation",
+    "manual-testing",
+    "ears",
+    "spec-driven"
+  ],
+  "author": "Bruno Waßerer (pragmion)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@pragmion/kiro-learning": "github:pragmion/kiro-learning",
+    "simple-git": "^3.27.0",
+    "yaml": "^2.6.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.24.0",
+    "fast-check": "^3.22.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "optionalDependencies": {
+    "nodemailer": "^6.9.0"
+  },
+  "files": [
+    "dist/",
+    "POWER.md",
+    "README.md",
+    "LICENSE",
+    "steering/"
+  ]
+}
